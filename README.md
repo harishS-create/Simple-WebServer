@@ -1,8 +1,8 @@
 # EX01 Developing a Simple Webserver
-## Date:
+## Date:02 December 2026
 
-## AIM:
-To develop a simple webserver to serve html pages and display the list of protocols in the TCP/IP protocol suite.
+## AIM: To develop a simple webserver to serve html pages and display the list of protocols in the TCP/IP protocol suite.
+
 
 ## DESIGN STEPS:
 ### Step 1: 
